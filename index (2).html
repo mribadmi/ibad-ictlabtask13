@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ICT Lab 13 | UET Mardan</title>
+  <style>
+    :root {
+      --navy: #102a43;
+      --blue: #1769aa;
+      --sky: #eaf4ff;
+      --ink: #183247;
+      --muted: #607589;
+      --white: #ffffff;
+      --line: #dce8f2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background: linear-gradient(145deg, #f4f9ff 0%, #eaf3fc 55%, #f8fbff 100%);
+      min-height: 100vh;
+    }
+    .topbar {
+      background: var(--navy);
+      color: white;
+      padding: 17px 7%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand { font-size: 17px; font-weight: 700; letter-spacing: .3px; }
+    .lab-tag {
+      border: 1px solid rgba(255,255,255,.35);
+      border-radius: 30px;
+      padding: 7px 13px;
+      font-size: 12px;
+      letter-spacing: .5px;
+    }
+    main { width: min(1050px, 88%); margin: 58px auto 45px; }
+    .intro { text-align: center; margin-bottom: 38px; }
+    .eyebrow {
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 13px;
+    }
+    h1 {
+      color: var(--navy);
+      font-size: clamp(32px, 5vw, 48px);
+      margin: 0 0 12px;
+      line-height: 1.12;
+    }
+    .intro p { color: var(--muted); font-size: 16px; margin: 0; }
+    .student {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 25px 0 0;
+    }
+    .student span {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 30px;
+      padding: 9px 15px;
+      color: #38536a;
+      font-size: 13px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 27px 24px 25px;
+      box-shadow: 0 12px 30px rgba(24, 62, 93, .07);
+      transition: transform .2s ease, box-shadow .2s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .card:hover { transform: translateY(-5px); box-shadow: 0 17px 35px rgba(24,62,93,.12); }
+    .card::before {
+      content: "";
+      height: 4px;
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      background: var(--accent);
+    }
+    .icon {
+      width: 54px; height: 54px;
+      border-radius: 15px;
+      display: grid; place-items: center;
+      background: var(--soft);
+      color: var(--accent);
+      font-size: 25px;
+      font-weight: 700;
+      margin-bottom: 21px;
+    }
+    .card h2 { color: var(--navy); font-size: 21px; margin: 0 0 10px; }
+    .card p { color: var(--muted); font-size: 14px; line-height: 1.65; min-height: 68px; margin: 0 0 22px; }
+    .open-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      width: 100%;
+      padding: 12px 16px;
+      color: white;
+      background: var(--accent);
+      text-decoration: none;
+      border-radius: 9px;
+      font-size: 14px;
+      font-weight: 700;
+      transition: filter .2s ease;
+    }
+    .open-link:hover { filter: brightness(.92); }
+    .docs { --accent: #2877d4; --soft: #eaf3ff; }
+    .sheets { --accent: #16865b; --soft: #e8f7ef; }
+    .slides { --accent: #d87528; --soft: #fff1e5; }
+    footer {
+      text-align: center;
+      color: #71869a;
+      font-size: 12px;
+      padding: 23px 15px 30px;
+    }
+    @media (max-width: 760px) {
+      main { margin-top: 42px; }
+      .cards { grid-template-columns: 1fr; gap: 15px; }
+      .card p { min-height: 0; }
+      .topbar { padding-left: 6%; padding-right: 6%; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">UET MARDAN</div>
+    <div class="lab-tag">ICT LAB 13</div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div class="eyebrow">Online Office Applications</div>
+      <h1>Work Smarter Online</h1>
+      <p>Explore the documents, spreadsheet and presentation below.</p>
+      <div class="student">
+        <span>Muhammad Ibad</span>
+        <span>Roll No. 12</span>
+        <span>Section B</span>
+      </div>
+    </section>
+
+    <section class="cards" aria-label="Online office applications">
+      <article class="card docs">
+        <div class="icon" aria-hidden="true">文</div>
+        <h2>Google Docs</h2>
+        <p>Create and edit documents online with simple writing and formatting tools.</p>
+        <a class="open-link" href="https://docs.google.com/document/d/1RoFCHqF7bMP54anfgYYy_tRiwNOO-m92I0DqIt0F0DI/edit?usp=sharing" target="_blank" rel="noopener">Open Document <span aria-hidden="true">↗</span></a>
+      </article>
+
+      <article class="card sheets">
+        <div class="icon" aria-hidden="true">▦</div>
+        <h2>Google Sheets</h2>
+        <p>Organize information in a spreadsheet and work with rows, columns and calculations.</p>
+        <a class="open-link" href="https://docs.google.com/spreadsheets/d/1cwZPHel6myBomqllGAlpB0zmO-md9eTKCp2qNk40UKY/edit?usp=sharing" target="_blank" rel="noopener">Open Spreadsheet <span aria-hidden="true">↗</span></a>
+      </article>
+
+      <article class="card slides">
+        <div class="icon" aria-hidden="true">▤</div>
+        <h2>Google Slides</h2>
+        <p>View a presentation made with slides, text and visual elements.</p>
+        <a class="open-link" href="https://docs.google.com/presentation/d/1KlAEj4gj4iYmruDA3pmXyeBtW522Z_pg/edit?usp=sharing" target="_blank" rel="noopener">Open Presentation <span aria-hidden="true">↗</span></a>
+      </article>
+    </section>
+  </main>
+
+  <footer>ICT Lab 13 &nbsp;|&nbsp; Muhammad Ibad &nbsp;|&nbsp; UET Mardan</footer>
+</body>
+</html>
